@@ -8,13 +8,13 @@
 
 stdenv.mkDerivation {
   pname = "cosmic-protocols";
-  version = "0-unstable-2026-05-08";
+  version = "0-unstable-2026-11-30";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-protocols";
-    rev = "c253ec1d6804afbcdf250f5cc37ae1194bba7bd2";
-    hash = "sha256-KO7VTxomhrnwzFlkkXSoP0eh3NRShBD4srW5W6temxo=";
+    rev = "7410f60f26c711ee4b69e42453cb913fbfeb1922";
+    hash = "sha256-IYEd3TTQ5ROTW3oA+i5cK7aB6vpeL2/tpg22S+gU1IE=";
   };
 
   makeFlags = [ "PREFIX=${placeholder "out"}" ];
