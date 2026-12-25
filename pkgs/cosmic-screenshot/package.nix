@@ -9,16 +9,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-screenshot";
-  version = "1.0.13-unstable-2026-05-12";
+  version = "1.12.0-unstable-2026-12-22";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-screenshot";
-    rev = "b917c631d155d71374fe2f2c0cbd2f4a33326420";
-    hash = "sha256-0vJ2vnmM9IiP7llil8BQN/YU/fmlLIOoJTQpp8o/OrA=";
+    rev = "919d0a8aedf9815e9e2304d1c28c2c9cf5b70092";
+    hash = "sha256-6sUdR0g4JaEJNpUuD2kFxsIRRnifUkRZ5N6U/vhe8EU=";
   };
 
-  cargoHash = "sha256-q0RJST1yeqPBjU5MseNZIrZw+brfDtQLKiw7wyViflE=";
+  cargoHash = "sha256-9qpUoiJaVCG0z/nQ8lOEiay+TzODtCXfhTjIYq3gPCM=";
 
   nativeBuildInputs = [ just ];
 
