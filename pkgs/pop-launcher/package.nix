@@ -14,16 +14,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "pop-launcher";
-  version = "0-unstable-2026-02-13";
+  version = "0-unstable-2026-12-31";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "launcher";
-    rev = "5b868510716673b31a650488401489898352e2d9";
-    hash = "sha256-HUI37LSu0FU5+xnpB4R93JdgDCckp5Zmo5CNH5fssl0=";
+    rev = "f3cb6b6282efba6c8979b735bdf189fb271dccca";
+    hash = "sha256-4RhB9U2dJLOcHreShbDMb9g1BfCEYACpq904HFgwAIA=";
   };
 
-  cargoHash = "sha256-9gYfQQQd/W3QQFavbLiJVFQDs0dkZtHDm3xNXZPzhLc=";
+  cargoHash = "sha256-hNDmj31bjdz1UgUiyEzyg1yr8zVwTqtJKDEzh30I3zw=";
 
   nativeBuildInputs = [
     just
