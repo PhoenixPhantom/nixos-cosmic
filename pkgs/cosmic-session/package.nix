@@ -11,16 +11,16 @@
 
 rustPlatform.buildRustPackage {
   pname = "cosmic-session";
-  version = "1.0.13-unstable-2026-05-07";
+  version = "1.12.0-unstable-2026-12-29";
 
   src = fetchFromGitHub {
     owner = "pop-os";
     repo = "cosmic-session";
-    rev = "495e591dc65987a0327b9dea646126ebdfe8a1db";
-    hash = "sha256-FphY53MaOUUR2oQfZak3HbT+kvysUnw2AIc4L9O+TcU=";
+    rev = "e018bf44addbcd7c38626b863029d716db1a3855";
+    hash = "sha256-vMWscf/ASkOhjWGu9Ror22bDbMJUXhnOhsxtKP7coo8=";
   };
 
-  cargoHash = "sha256-5dLG40X+yxJo566guyHqOCLNp+uNSE+HONS8GIDm58A=";
+  cargoHash = "sha256-qVIOaUf2ZuE8xJ+xNEWeP9iifzWbDerlEvtqW5FZVwU=";
 
   postPatch = ''
     substituteInPlace data/start-cosmic \
